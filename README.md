@@ -13,7 +13,7 @@ Ce projet est développé dans le cadre de notre module universitaire. Il consis
 * JavaScript 
 
 ## État du projet
-* [x] Création du dépôt GitHub
-* [ ] Mise en place de la structure de base (index.html et style.css)
+* [] Création du dépôt GitHub
+* [x ] Mise en place de la structure de base (index.html et style.css)
 * [ ] Développement des fonctionnalités principales
 * [ ] Finalisation et mise en ligne
